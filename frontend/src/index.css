@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-imperial: #002D1E;
+  --color-octa: #00FF33;
+  --color-gelo: #FFFFFF;
+  
+  --color-fundo: #F8F9F8;
+  --color-texto-main: #1A3E31;
+  --color-texto-sec: #C0C8C6;
+  --color-card: #001A0F;
+  
+  --color-cta: #00A31F;
+  --color-cta-hover: rgba(0, 255, 51, 0.8);
+  --color-sucesso: #00FF33;
+
+  --font-sans: "Inter", "Roboto", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-fundo text-texto-main font-sans antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply text-texto-main font-bold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .borda {
+    @apply border-[#C0C8C6];
+  }
+}

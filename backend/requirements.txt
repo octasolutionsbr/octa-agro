@@ -1,0 +1,9 @@
+fastapi==0.111.0
+uvicorn==0.30.1
+python-dotenv==1.0.1
+supabase==2.5.1
+pynasapower==0.3.3
+planet==2.0.1
+requests==2.32.3
+google-genai==0.6.0
+pandas==2.2.2
